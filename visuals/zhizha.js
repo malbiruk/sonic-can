@@ -1,0 +1,18 @@
+a.show()
+a.setBins(6)
+s0.initCam()
+src(s0)
+  .color(2, .5, 2)
+  .hue(-.1)
+  .brightness()
+  .repeat(5, 5, .2, .2)
+  .rotate(() => time / 50)
+  .blend(
+    voronoi(20, 0.1, () => a.fft[0] * -5))
+  .kaleid(10)
+  .contrast(.7)
+  .rotate(() => time / 50)
+  .posterize([2, 2, 2])
+  .modulate(
+    noise(10, .1)
+  ).out(o0)

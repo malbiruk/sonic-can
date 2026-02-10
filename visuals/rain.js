@@ -1,0 +1,15 @@
+
+a.setBins(3)
+a.setCutoff(3)
+a.setSmooth(0.2)
+a.show()
+
+voronoi(50,1)
+  .luma(() => 0.55/a.fft[0]).add(shape(1,1).luma(1))
+  .modulate(osc(-1000,-1)
+            .modulate(osc().luma()))
+  .blend(o0)
+  .blend(o0)
+  .blend(o0)
+  .blend(o0)
+  .out()

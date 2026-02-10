@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Media files (samples, videos referenced by Hydra scripts)
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.mp4
+*.avi
+*.mkv
